@@ -168,9 +168,9 @@ Pharmaceutical-Sales-Analytics/
 | Dataset inspection | Completed |
 | Excel preparation | Completed |
 | MySQL database and table creation | Completed |
-| SQL data import validation | In progress |
-| SQL data cleaning | In progress |
-| SQL business analysis | In progress |
+| SQL data import validation | Completed |
+| SQL data cleaning | Completed |
+| SQL business analysis | Completed |
 | Python EDA | Pending |
 | Power BI dashboard | Pending |
 | Tableau dashboard | Pending |
