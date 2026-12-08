@@ -171,8 +171,8 @@ Pharmaceutical-Sales-Analytics/
 | SQL data import validation | Completed |
 | SQL data cleaning | Completed |
 | SQL business analysis | Completed |
-| Python EDA | Complete |
-| Power BI dashboard | Pending |
+| Python EDA | Completed |
+| Power BI dashboard | Completed |
 | Tableau dashboard | Pending |
 | Final insights and documentation | Pending |
 
