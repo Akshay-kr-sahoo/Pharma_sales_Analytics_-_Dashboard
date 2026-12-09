@@ -150,8 +150,6 @@ Pharmaceutical-Sales-Analytics/
 ├── PowerBI/
 │   └── pharmaceutical_sales_dashboard.pbix
 │
-├── Tableau/
-│   └── pharmaceutical_sales_dashboard.twbx
 │
 └── README.md
 ```
