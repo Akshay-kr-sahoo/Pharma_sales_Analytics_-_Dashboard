@@ -57,7 +57,6 @@ The project follows an end-to-end data analytics workflow, from data inspection 
 | NumPy | Numerical operations |
 | Matplotlib / Seaborn | Data visualization |
 | Power BI | Interactive business intelligence dashboard |
-| Tableau | Data visualization and dashboard development |
 | GitHub | Project documentation and portfolio presentation |
 
 ## Project Workflow
@@ -173,8 +172,7 @@ Pharmaceutical-Sales-Analytics/
 | SQL business analysis | Completed |
 | Python EDA | Completed |
 | Power BI dashboard | Completed |
-| Tableau dashboard | Pending |
-| Final insights and documentation | Pending |
+| Final insights and documentation | Completed |
 
 ## Expected Learning Outcomes
 
